@@ -8,8 +8,8 @@
 ```
 
 ```
-**Nama Mahasiswa:** [Isi Nama Lengkap Anda]
-**NIM:** [Isi NIM Anda]
+**Nama Mahasiswa:** [M. Ariel Ramdhani]
+**NIM:** [2555201028]
 ```
 
 ```
